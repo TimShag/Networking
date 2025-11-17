@@ -1,0 +1,41 @@
+Jun 22 17:22:02.072 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 22 17:22:02.072 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 48347.
+Jun 22 17:22:02.080 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 22 17:22:02.080 HYPERVISOR: exec_cmd: hypervisor working_dir /home/tim/GNS3/projects/t5/project-files/dynamips 
+Jun 22 17:22:02.080 GENERAL: working_dir=/home/tim/GNS3/projects/t5/project-files/dynamips
+Jun 22 17:22:02.080 HYPERVISOR: exec_cmd: hypervisor working_dir /home/tim/GNS3/projects/t5/project-files/dynamips/9a8675a9-cf8a-4f6e-85fe-febfcf55a28d 
+Jun 22 17:22:02.080 GENERAL: working_dir=/home/tim/GNS3/projects/t5/project-files/dynamips/9a8675a9-cf8a-4f6e-85fe-febfcf55a28d
+Jun 22 17:22:02.080 HYPERVISOR: exec_cmd: vm create R2 2 c3745 
+Jun 22 17:22:02.081 VM: VM R2 created.
+Jun 22 17:22:02.081 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Jun 22 17:22:02.081 HYPERVISOR: exec_cmd: c3745 get_mac_addr R2 
+Jun 22 17:22:02.081 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 17:22:02.081 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 17:22:02.081 HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x60aa5f14 
+Jun 22 17:22:02.081 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Jun 22 17:22:02.081 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Jun 22 17:22:02.082 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Jun 22 17:22:02.118 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 17:22:05.266 HYPERVISOR: exec_cmd: nio create_udp udp-2deea1cf-1a20-4138-8312-eab7c8018770 10004 127.0.0.1 10005 
+Jun 22 17:22:05.472 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-2deea1cf-1a20-4138-8312-eab7c8018770 
+Jun 22 17:22:05.473 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 17:22:10.987 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 22 17:22:10.988 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/tim/GNS3/projects/t5/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Jun 22 17:22:10.988 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 17:22:10.988 HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+Jun 22 17:22:10.988 HYPERVISOR: exec_cmd: vm start R2 
+Jun 22 17:26:41.229 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 22 17:26:41.229 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 22 17:33:33.369 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 17:33:33.369 HYPERVISOR: exec_cmd: vm slot_disable_nio R2 0 0 
+Jun 22 17:33:33.385 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 0 
+Jun 22 17:33:33.386 HYPERVISOR: exec_cmd: nio delete udp-2deea1cf-1a20-4138-8312-eab7c8018770 
+Jun 22 17:33:33.571 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 17:33:33.571 HYPERVISOR: exec_cmd: vm stop R2 
+Jun 22 17:33:33.650 VM: VM R2 shutdown.
+Jun 22 17:33:33.651 HYPERVISOR: exec_cmd: vm extract_config R2 
+Jun 22 17:33:33.651 HYPERVISOR: exec_cmd: vm delete R2 
+Jun 22 17:33:33.651 VM: VM R2 destroyed.
+Jun 22 17:33:33.652 HYPERVISOR: exec_cmd: hypervisor stop 
+Jun 22 17:33:33.793 HYPERVISOR: Stopped.
+Jun 22 17:33:33.793 GENERAL: reset done.

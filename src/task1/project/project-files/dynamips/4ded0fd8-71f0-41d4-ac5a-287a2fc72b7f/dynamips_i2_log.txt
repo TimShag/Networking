@@ -1,0 +1,36 @@
+Jun 22 13:35:16.314 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+Jun 22 13:35:16.314 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 34967.
+Jun 22 13:35:16.321 HYPERVISOR: exec_cmd: hypervisor version 
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: hypervisor working_dir /home/tim/GNS3/projects/task1/project-files/dynamips 
+Jun 22 13:35:16.322 GENERAL: working_dir=/home/tim/GNS3/projects/task1/project-files/dynamips
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: hypervisor working_dir /home/tim/GNS3/projects/task1/project-files/dynamips/367ba03c-c9b1-48d7-8947-ad38d5df1984 
+Jun 22 13:35:16.322 GENERAL: working_dir=/home/tim/GNS3/projects/task1/project-files/dynamips/367ba03c-c9b1-48d7-8947-ad38d5df1984
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: vm create R2 2 c3745 
+Jun 22 13:35:16.322 VM: VM R2 created.
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: c3745 get_mac_addr R2 
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 13:35:16.322 HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x60aa5f14 
+Jun 22 13:35:16.323 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Jun 22 13:35:16.323 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Jun 22 13:35:16.323 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Jun 22 13:35:16.359 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 13:35:17.572 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 13:35:20.415 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 13:35:24.374 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 13:35:26.745 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 13:35:29.958 HYPERVISOR: exec_cmd: nio create_udp udp-a93deae4-206d-4aa7-9289-d02b99ae8b97 10004 127.0.0.1 10005 
+Jun 22 13:35:30.164 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-a93deae4-206d-4aa7-9289-d02b99ae8b97 
+Jun 22 13:35:30.164 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 13:35:35.876 HYPERVISOR: exec_cmd: nio create_udp udp-3e099328-767f-4d1f-a425-7bd5694b05ad 10008 127.0.0.1 10009 
+Jun 22 13:35:35.877 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-3e099328-767f-4d1f-a425-7bd5694b05ad 
+Jun 22 13:35:35.877 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 13:35:41.374 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Jun 22 13:35:41.374 HYPERVISOR: exec_cmd: vm set_ghost_file R2 /home/tim/GNS3/projects/task1/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+Jun 22 13:35:41.374 HYPERVISOR: exec_cmd: vm get_status R2 
+Jun 22 13:35:41.374 HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+Jun 22 13:35:41.375 HYPERVISOR: exec_cmd: vm start R2 
+Jun 22 14:12:48.208 HYPERVISOR: exec_cmd: vm set_ios R2 /home/tim/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+Jun 22 14:16:27.773 HYPERVISOR: exec_cmd: nio bind_filter udp-3e099328-767f-4d1f-a425-7bd5694b05ad 2 capture 
+Jun 22 14:16:27.773 HYPERVISOR: exec_cmd: nio setup_filter udp-3e099328-767f-4d1f-a425-7bd5694b05ad 2 en10mb /home/tim/GNS3/projects/task1/project-files/captures/R2_FastEthernet01_to_R3_FastEthernet00.pcap 
